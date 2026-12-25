@@ -1,0 +1,13 @@
+=== SINGLE-SCR UNIT VERIFICATION SUMMARY ===
+
+[TEST 1 - Conduction & Latch] PASS | Cont=9.8392 A, v1=9.8392 A, v2=9.8392 A (diff v1=-0.000%, v2=-0.000%)
+[TEST 2a - Unlatched (<IL=0.6A) Immediate Turn-Off] PASS | Cont end=0.2788 A, v1 pk=0.279 end=1.0456e-04 A, v2 pk=0.279 end=1.0456e-04 A
+[TEST 2b - v2 Holding Current IH=0.3A] PASS | @320us (0.45A>IH)=0.4500 A, @370us state=4, @500us=-8.2540e-14 A
+[TEST 3 - <Tq (100us<200us) Re-Conduction] PASS | Cont pk=0.000 A (note: R2024b Cont Detailed Thyristor), v1 pk=9.839 A (cnt=1), v2 pk=9.839 A (cnt=1)
+  (diag) t3_c: @140us=10.132A, @200us=-0.000A, @260us=0.000A, @300us=0.000A
+[TEST 4 - >=Tq (250us>200us) Safe Blocking] PASS | Cont max=5.000e-04 A, v1 max=5.246e-04 A (cnt=0), v2 max=5.246e-04 A (cnt=0)
+[TEST 5a - 0V Hold-Off Differentiation] PASS | v1 (SPS)=5.246e-04 A [BLOCK], v2 (Phys)=9.839 A [RECOND]
+[TEST 5b - Weak -2V (220us, Tq_eff=260us)] PASS | v1 (SPS)=5.246e-04 A [BLOCK], v2 (Phys)=9.839 A [RECOND]
+[TEST 5c - Weak -2V (290us > 260us)] PASS | v2 (Phys)=5.246e-04 A [BLOCK]
+
+OVERALL UNIT TEST: PASS

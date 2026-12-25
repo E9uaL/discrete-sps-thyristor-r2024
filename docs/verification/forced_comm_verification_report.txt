@@ -1,0 +1,38 @@
+=== FORCED COMMUTATION VERIFICATION REPORT ===
+
+------------------------------------------------------------
+Model: baseline | Elapsed: 61.64 s | StopTime: 0.12 s
+  forced-commutation benchMode1 transitions (total=2):
+    t = 0.100160 s : 2 -> 4
+    t = 0.108000 s : 4 -> 5
+  forced-commutation benchMode2 transitions (total=2):
+    t = 0.100160 s : 2 -> 4
+    t = 0.108440 s : 4 -> 5
+  turn_off_detector turnoff_ready: Branch1=0.108000 s, Branch2=0.108440 s, SyncAND=NEVER
+  Final 5ms max |i_scr|: Branch1=[0.003 0.002 0.003] A, Branch2=[0.003 0.002 0.003] A
+------------------------------------------------------------
+Model: v1_SPS | Elapsed: 70.85 s | StopTime: 0.12 s
+  forced-commutation benchMode1 transitions (total=2):
+    t = 0.100160 s : 2 -> 4
+    t = 0.113440 s : 4 -> 5
+  forced-commutation benchMode2 transitions (total=2):
+    t = 0.100160 s : 2 -> 4
+    t = 0.113320 s : 4 -> 5
+  turn_off_detector turnoff_ready: Branch1=0.113440 s, Branch2=0.113320 s, SyncAND=NEVER
+  Re-conduction events (t >= 0.095s) [Branch1 s1..s6]: [20  14  49  46  45  50]
+  Re-conduction events (t >= 0.095s) [Branch2 s1..s6]: [20  14  49  46  45  50]
+  Final 5ms max |i_scr|: Branch1=[0.003 0.002 0.003] A, Branch2=[0.003 0.002 0.003] A
+------------------------------------------------------------
+Model: v2_Physics | Elapsed: 69.24 s | StopTime: 0.12 s
+  forced-commutation benchMode1 transitions (total=2):
+    t = 0.100160 s : 2 -> 4
+    t = 0.116760 s : 4 -> 5
+  forced-commutation benchMode2 transitions (total=2):
+    t = 0.100160 s : 2 -> 4
+    t = 0.116520 s : 4 -> 5
+  turn_off_detector turnoff_ready: Branch1=0.116760 s, Branch2=0.116520 s, SyncAND=NEVER
+  Re-conduction events (t >= 0.095s) [Branch1 s1..s6]: [689    74  1282   892   434   696]
+  Re-conduction events (t >= 0.095s) [Branch2 s1..s6]: [689    74  1282   892   434   696]
+  Final 5ms max |i_scr|: Branch1=[0.006 0.003 0.006] A, Branch2=[0.006 0.003 0.006] A
+Linked model update OK: model_SCRTq_v1_SPS_linked (24.27 s)
+Linked model update OK: model_SCRTq_v2_Physics_linked (23.52 s)

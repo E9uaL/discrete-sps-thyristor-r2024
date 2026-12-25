@@ -1,0 +1,60 @@
+=== FORCED COMMUTATION DEEP ANALYSIS ===
+
+------------------------------------------------------------
+MODEL: baseline (StopTime=0.120 s, SimTime=61.64 s)
+  Branch1: S4=0.100160 s -> S5=0.108000 s (dur=7.840 ms)
+  Branch2: S4=0.100160 s -> S5=0.108440 s (dur=8.280 ms)
+  Branch1 vs Branch2 S5 delta: -0.440 ms
+  Peak |i_scr| during S4: Branch1=[0.00 141.51 137.28] A | Branch2=[0.00 141.51 137.28] A
+  Peak |i_scr| after own S5: Branch1=[0.0033 0.0035 0.0034] A | Branch2=[0.0033 0.0033 0.0033] A
+  Branch1 last |i_scr|>0.6A: P1=NONE P2=0.100185s(7.82ms before S5) P3=0.100184s(7.82ms before S5) 
+  Branch1 turnoff_ready==1: first=0.108000s, last=0.120000s, samples=12001
+  Branch1 @(t5-40us): phrdy=[1 0 1], tqcnt=[0 5 6], vrev=[0.0 26.9 127.7]V
+  Branch2 last |i_scr|>0.6A: P1=NONE P2=0.100185s(8.26ms before S5) P3=0.100184s(8.26ms before S5) 
+  Branch2 turnoff_ready==1: first=0.108440s, last=0.120000s, samples=11561
+  Branch2 @(t5-40us): phrdy=[1 0 1], tqcnt=[0 5 6], vrev=[0.0 38.2 123.9]V
+  sync_and_signal==1 samples: 0
+
+------------------------------------------------------------
+MODEL: v1_SPS (StopTime=0.120 s, SimTime=70.85 s)
+  Branch1: S4=0.100160 s -> S5=0.113440 s (dur=13.280 ms)
+  Branch2: S4=0.100160 s -> S5=0.113320 s (dur=13.160 ms)
+  Branch1 vs Branch2 S5 delta: 0.120 ms
+  Peak |i_scr| during S4: Branch1=[17.28 107.72 101.22] A | Branch2=[17.28 107.72 101.22] A
+  Peak |i_scr| after own S5: Branch1=[0.0034 0.0040 0.0033] A | Branch2=[0.0056 0.0040 0.0033] A
+  Branch1 last |i_scr|>0.6A: P1=0.102685s(10.76ms before S5) P2=0.105871s(7.57ms before S5) P3=0.106145s(7.30ms before S5) 
+  Branch1 turnoff_ready==1: first=0.113440s, last=0.120000s, samples=6561
+  Branch1 @(t5-40us): phrdy=[1 1 0], tqcnt=[6 6 5], vrev=[319.4 -275.9 54.4]V
+  Branch2 last |i_scr|>0.6A: P1=0.102685s(10.64ms before S5) P2=0.105871s(7.45ms before S5) P3=0.106145s(7.18ms before S5) 
+  Branch2 turnoff_ready==1: first=0.113320s, last=0.120000s, samples=6681
+  Branch2 @(t5-40us): phrdy=[1 1 0], tqcnt=[6 6 5], vrev=[168.3 -148.9 24.2]V
+  sync_and_signal==1 samples: 0
+  Per-SCR Branch1 analysis (sampled at 1us):
+    SCR1: recond_S4=  18 | last_ON=0.102689s | last_notOFF=0.102889s (margin=10.551ms) | afterS5 ON=0 TQ=0
+    SCR2: recond_S4=  14 | last_ON=0.101838s | last_notOFF=0.102038s (margin=11.402ms) | afterS5 ON=0 TQ=0
+    SCR3: recond_S4=  43 | last_ON=0.105874s | last_notOFF=0.106073s (margin=7.367ms) | afterS5 ON=0 TQ=0
+    SCR4: recond_S4=  41 | last_ON=0.105056s | last_notOFF=0.105256s (margin=8.184ms) | afterS5 ON=0 TQ=0
+    SCR5: recond_S4=  43 | last_ON=0.105326s | last_notOFF=0.105526s (margin=7.914ms) | afterS5 ON=0 TQ=0
+    SCR6: recond_S4=  46 | last_ON=0.106148s | last_notOFF=0.106348s (margin=7.092ms) | afterS5 ON=0 TQ=0
+
+------------------------------------------------------------
+MODEL: v2_Physics (StopTime=0.120 s, SimTime=69.24 s)
+  Branch1: S4=0.100160 s -> S5=0.116760 s (dur=16.600 ms)
+  Branch2: S4=0.100160 s -> S5=0.116520 s (dur=16.360 ms)
+  Branch1 vs Branch2 S5 delta: 0.240 ms
+  Peak |i_scr| during S4: Branch1=[15.02 108.12 101.90] A | Branch2=[15.02 108.12 101.90] A
+  Peak |i_scr| after own S5: Branch1=[0.0037 0.0024 0.0033] A | Branch2=[0.0060 0.0029 0.0058] A
+  Branch1 last |i_scr|>0.6A: P1=0.103058s(13.70ms before S5) P2=0.109777s(6.98ms before S5) P3=0.106392s(10.37ms before S5) 
+  Branch1 turnoff_ready==1: first=0.116760s, last=0.120000s, samples=3241
+  Branch1 @(t5-40us): phrdy=[1 0 1], tqcnt=[6 5 6], vrev=[243.0 45.9 247.0]V
+  Branch2 last |i_scr|>0.6A: P1=0.103058s(13.46ms before S5) P2=0.109777s(6.74ms before S5) P3=0.106392s(10.13ms before S5) 
+  Branch2 turnoff_ready==1: first=0.116520s, last=0.120000s, samples=3481
+  Branch2 @(t5-40us): phrdy=[1 0 1], tqcnt=[6 5 6], vrev=[176.9 23.5 157.6]V
+  sync_and_signal==1 samples: 0
+  Per-SCR Branch1 analysis (sampled at 1us):
+    SCR1: recond_S4= 103 | last_ON=0.103060s | last_notOFF=0.103314s (margin=13.446ms) | afterS5 ON=0 TQ=0
+    SCR2: recond_S4=  20 | last_ON=0.101914s | last_notOFF=0.102186s (margin=14.574ms) | afterS5 ON=0 TQ=0
+    SCR3: recond_S4= 179 | last_ON=0.109779s | last_notOFF=0.110025s (margin=6.735ms) | afterS5 ON=0 TQ=0
+    SCR4: recond_S4= 139 | last_ON=0.108558s | last_notOFF=0.108836s (margin=7.924ms) | afterS5 ON=0 TQ=0
+    SCR5: recond_S4=  77 | last_ON=0.105228s | last_notOFF=0.105502s (margin=11.258ms) | afterS5 ON=0 TQ=0
+    SCR6: recond_S4=  97 | last_ON=0.106392s | last_notOFF=0.106648s (margin=10.112ms) | afterS5 ON=0 TQ=0
